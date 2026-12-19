@@ -34,21 +34,70 @@ export type Project = {
   title: string;
   description: string;
   image?: string; // e.g. "/projects/my-project.png"
-  tech: string[];
+  tech?: string[];
   github?: string;
   live?: string;
 };
 
-// Add projects here. Example:
+// Add the newest project first. Upload thumbnails to /public/projects.
+// Example:
 // {
 //   title: "Project name",
 //   description: "What it does, and what you built.",
 //   image: "/projects/project-name.png",
-//   tech: ["Python", "PyTorch", "OpenCV"],
 //   github: "https://github.com/...",
 //   live: "https://...",
 // },
-export const projects: Project[] = [];
+export const projects: Project[] = [
+  {
+    title: "Autonomous AI Snake — A* Pathfinding & Explainable AI Engine",
+    description:
+      "Built a zero-input autonomous Snake engine powered by A* pathfinding and BFS flood-fill spatial risk analysis. It uses a six-tier decision hierarchy to prevent self-trapping, with real-time explainable AI decisions, survival analytics, CSV telemetry, and automated 24/7 cloud availability.",
+    image: "/projects/AI-miniproject.png",
+    tech: [
+      "Python",
+      "Streamlit",
+      "A* Search",
+      "BFS Flood-Fill",
+      "GitHub Actions",
+      "Playwright",
+    ],
+    github: "https://github.com/GuruPrasadM6364/AI_Miniproject",
+    live: "https://aiminiproject.streamlit.app",
+  },
+  {
+    title: "FinBot — Real-Time AI Trading & Technical Analysis Assistant",
+    description:
+      "Developed a domain-restricted financial analysis chatbot combining live market data with Groq-hosted LLMs. It calculates RSI, MACD, Bollinger Bands, moving averages, ATR, and stochastic indicators, extracts financial intent, and presents live market insights in Streamlit.",
+    image: "/projects/AI-finbot.png",
+    tech: [
+      "Python",
+      "Streamlit",
+      "Groq API",
+      "Llama 3.3 70B",
+      "yfinance",
+      "Pandas",
+      "NumPy",
+    ],
+    github: "https://github.com/GuruPrasadM6364/AI_CHATBOT-Finance-Trading-and-stock-market-",
+    live: "https://aitradingchatbot.streamlit.app",
+  },
+  {
+    title: "AI Hangman — Bayesian Inference & Explainable AI Agent",
+    description:
+      "Created an interactive reverse-Hangman game where an AI agent deduces secret words using Bayesian probability updates and real-time LLM reasoning. It combines letter-frequency priors, dynamic candidate filtering, posterior probability charts, and turn-by-turn explanations.",
+    image: "/projects/AI-Hangman.png",
+    tech: [
+      "Python",
+      "Streamlit",
+      "Bayesian Inference",
+      "Groq API",
+      "Llama 3.3 70B",
+    ],
+    github: "https://github.com/GuruPrasadM6364/AI_HANGMAN",
+    live: "https://aihangman-project.streamlit.app",
+  },
+];
 
 export const coreSkills: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python"] },
